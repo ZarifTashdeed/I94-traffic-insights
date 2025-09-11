@@ -1,7 +1,7 @@
 # I94-traffic-insights
 **Goal:**
 
-Analyze westbound traffic data from Interstate-94 to uncover which factors including time, seasonality, and weather conditions - are most strongly associated with heavy traffic.
+Analyze westbound traffic data from Interstate-94 to uncover which factors including time, seasonality, and weather conditions are most strongly associated with heavy traffic.
 
 ![original-7c2def52c14cd6019275237d7bdcb539](https://github.com/user-attachments/assets/3cbc9b5f-7b4d-4240-8954-1434b22f7493)
 
