@@ -1,4 +1,4 @@
-# I94-traffic-insights
+# I94 Traffic Insights
 **Goal:**
 
 Analyze westbound traffic data from Interstate-94 to uncover which factors including time, seasonality, and weather conditions are most strongly associated with heavy traffic.
